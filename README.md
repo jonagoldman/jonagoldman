@@ -1,4 +1,4 @@
-# Jonathan Goldman
+# Jona Goldman
 
 Senior PHP / Laravel developer based in Buenos Aires, Argentina. I've been building web products for 15+ years, these days mostly with Laravel on the backend and Vue/Nuxt with TypeScript on the frontend.
 
